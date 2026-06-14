@@ -1,0 +1,285 @@
+<mxGraphModel dx="1123" dy="2257" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- PPedido (presentation) -->
+    <mxCell id="ppedido" value="PPedido" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;fillColor=#ffcc99;strokeColor=#36393d;" parent="1" vertex="1">
+      <mxGeometry x="60" y="22" width="320" height="540" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-1" value="+ txtIdPedido: EditText" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="28" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-2" value="+ txtFecha: EditText" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="52" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-3" value="+ txtTotal: EditText" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="76" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-4" value="+ spnUsuario: Spinner" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="100" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-5" value="+ spnProducto: Spinner" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="124" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-6" value="+ txtCantidad: EditText" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="148" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-7" value="+ btnAgregarProducto: Button" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="172" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-8" value="+ btnCrearPedido: Button" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="196" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-9" value="+ btnActualizarPedido: Button" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="220" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-10" value="+ btnEliminarPedido: Button" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="244" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-11" value="+ lvDetallePedido: ListView" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="268" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-line" value="" style="line;strokeWidth=1;strokeColor=#909090;" parent="ppedido" vertex="1">
+      <mxGeometry y="296" width="320" height="8" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-12" value="+ listarPedidos(): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="304" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-13" value="+ crearPedido(): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="328" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-14" value="+ actualizarPedido(): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="352" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-15" value="+ eliminarPedido(): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="376" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-16" value="+ listarProductos(): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="400" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ppedido-17" value="+ listarUsuarios(): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ppedido" vertex="1">
+      <mxGeometry y="424" width="320" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- NPedido -->
+    <mxCell id="npedido" value="NPedido" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;fillColor=#ccffcc;strokeColor=#36393d;" parent="1" vertex="1">
+      <mxGeometry x="420" y="22" width="320" height="220" as="geometry" />
+    </mxCell>
+    <mxCell id="npedido-1" value="- detallePedido: NDetallePedido" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="npedido" vertex="1">
+      <mxGeometry y="28" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="npedido-2" value="getLista(): List&lt;NPedido&gt;" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="npedido" vertex="1">
+      <mxGeometry y="52" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="npedido-3" value="crear(idPedido: String, fecha: String, total: Double, idUsuario: String, detalle: List&lt;NDetallePedido&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="npedido" vertex="1">
+      <mxGeometry y="76" width="320" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="npedido-4" value="actualizar(idPedido: String, fecha: String, total: Double, idUsuario: String, detalle: List&lt;NDetallePedido&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="npedido" vertex="1">
+      <mxGeometry y="120" width="320" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="npedido-5" value="eliminar(idPedido: String): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="npedido" vertex="1">
+      <mxGeometry y="164" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="npedido-6" value="getUsuarios(): List&lt;NUsuario&gt;" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="npedido" vertex="1">
+      <mxGeometry y="188" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="npedido-7" value="getDetallePedido(idPedido: String): List&lt;NDetallePedido&gt;" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="npedido" vertex="1">
+      <mxGeometry y="212" width="320" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- NDetallePedido -->
+    <mxCell id="ndetalle" value="NDetallePedido" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;fillColor=#ccffcc;strokeColor=#36393d;" parent="1" vertex="1">
+      <mxGeometry x="420" y="260" width="320" height="140" as="geometry" />
+    </mxCell>
+    <mxCell id="ndetalle-1" value="getLista(idPedido: String): List&lt;NDetallePedido&gt;" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ndetalle" vertex="1">
+      <mxGeometry y="28" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ndetalle-2" value="agregar(idPedido: String, idProducto: String, cantidad: Int, subtotal: Double): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ndetalle" vertex="1">
+      <mxGeometry y="52" width="320" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="ndetalle-3" value="actualizar(idPedido: String, idProducto: String, cantidad: Int, subtotal: Double): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ndetalle" vertex="1">
+      <mxGeometry y="96" width="320" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="ndetalle-4" value="eliminar(idPedido: String, idProducto: String): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ndetalle" vertex="1">
+      <mxGeometry y="140" width="320" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- DPedido -->
+    <mxCell id="dpedido" value="DPedido" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;fillColor=#ccccff;strokeColor=#36393d;" parent="1" vertex="1">
+      <mxGeometry x="760" y="22" width="320" height="220" as="geometry" />
+    </mxCell>
+    <mxCell id="dpedido-1" value="idPedido: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dpedido" vertex="1">
+      <mxGeometry y="28" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dpedido-2" value="fecha: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dpedido" vertex="1">
+      <mxGeometry y="52" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dpedido-3" value="total: Double" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dpedido" vertex="1">
+      <mxGeometry y="76" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dpedido-4" value="idUsuario: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dpedido" vertex="1">
+      <mxGeometry y="100" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dpedido-5" value="table: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dpedido" vertex="1">
+      <mxGeometry y="124" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dpedido-line" value="" style="line;strokeWidth=1;strokeColor=#909090;" parent="dpedido" vertex="1">
+      <mxGeometry y="150" width="320" height="8" as="geometry" />
+    </mxCell>
+    <mxCell id="dpedido-6" value="getLista(): List&lt;DPedido&gt;" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dpedido" vertex="1">
+      <mxGeometry y="158" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dpedido-7" value="crear(DPedido, List&lt;DDetallePedido&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dpedido" vertex="1">
+      <mxGeometry y="182" width="320" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="dpedido-8" value="actualizar(String, DPedido, List&lt;DDetallePedido&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dpedido" vertex="1">
+      <mxGeometry y="212" width="320" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="dpedido-9" value="eliminar(String): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dpedido" vertex="1">
+      <mxGeometry y="240" width="320" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- DDetallePedido -->
+    <mxCell id="ddetalle" value="DDetallePedido" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;fillColor=#ccccff;strokeColor=#36393d;" parent="1" vertex="1">
+      <mxGeometry x="760" y="260" width="320" height="180" as="geometry" />
+    </mxCell>
+    <mxCell id="ddetalle-1" value="idPedido: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ddetalle" vertex="1">
+      <mxGeometry y="28" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ddetalle-2" value="idProducto: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ddetalle" vertex="1">
+      <mxGeometry y="52" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ddetalle-3" value="cantidad: Int" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ddetalle" vertex="1">
+      <mxGeometry y="76" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ddetalle-4" value="subtotal: Double" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ddetalle" vertex="1">
+      <mxGeometry y="100" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ddetalle-5" value="table: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ddetalle" vertex="1">
+      <mxGeometry y="124" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ddetalle-line" value="" style="line;strokeWidth=1;strokeColor=#909090;" parent="ddetalle" vertex="1">
+      <mxGeometry y="148" width="320" height="8" as="geometry" />
+    </mxCell>
+    <mxCell id="ddetalle-6" value="getLista(idPedido: String): List&lt;DDetallePedido&gt;" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ddetalle" vertex="1">
+      <mxGeometry y="156" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ddetalle-7" value="agregar(DDetallePedido): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ddetalle" vertex="1">
+      <mxGeometry y="180" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ddetalle-8" value="actualizar(String, DDetallePedido): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ddetalle" vertex="1">
+      <mxGeometry y="204" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="ddetalle-9" value="eliminar(String, String): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ddetalle" vertex="1">
+      <mxGeometry y="228" width="320" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- NProducto -->
+    <mxCell id="nproducto" value="NProducto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;fillColor=#ccffcc;strokeColor=#36393d;" parent="1" vertex="1">
+      <mxGeometry x="60" y="620" width="320" height="120" as="geometry" />
+    </mxCell>
+    <mxCell id="nproducto-1" value="getLista(): List&lt;NProducto&gt;" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="nproducto" vertex="1">
+      <mxGeometry y="28" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="nproducto-2" value="agregar(idProducto: String, nombre: String, descripcion: String, precio: Double, stock: Int, idCategoria: String): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="nproducto" vertex="1">
+      <mxGeometry y="52" width="320" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="nproducto-3" value="actualizar(idProducto: String, nombre: String, descripcion: String, precio: Double, stock: Int, idCategoria: String): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="nproducto" vertex="1">
+      <mxGeometry y="96" width="320" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="nproducto-4" value="eliminar(idProducto: String): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="nproducto" vertex="1">
+      <mxGeometry y="140" width="320" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- DProducto -->
+    <mxCell id="dproducto" value="DProducto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;fillColor=#ccccff;strokeColor=#36393d;" parent="1" vertex="1">
+      <mxGeometry x="420" y="620" width="320" height="240" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-1" value="idProducto: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="28" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-2" value="nombre: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="52" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-3" value="descripcion: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="76" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-4" value="precio: Double" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="100" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-5" value="stock: Int" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="124" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-6" value="idCategoria: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="148" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-7" value="table: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="172" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-line" value="" style="line;strokeWidth=1;strokeColor=#909090;" parent="dproducto" vertex="1">
+      <mxGeometry y="196" width="320" height="8" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-8" value="getLista(): List&lt;DProducto&gt;" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="204" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-9" value="agregar(DProducto): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="228" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-10" value="actualizar(String, DProducto): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="252" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dproduct-11" value="eliminar(String): void" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dproducto" vertex="1">
+      <mxGeometry y="276" width="320" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- NCategoria -->
+    <mxCell id="ncategoria" value="NCategoria" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;fillColor=#ccffcc;strokeColor=#36393d;" parent="1" vertex="1">
+      <mxGeometry x="760" y="620" width="320" height="84" as="geometry" />
+    </mxCell>
+    <mxCell id="ncategoria-1" value="getLista(): List&lt;NCategoria&gt;" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="ncategoria" vertex="1">
+      <mxGeometry y="28" width="320" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- DCategoria -->
+    <mxCell id="dcategoria" value="DCategoria" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;fillColor=#ccccff;strokeColor=#36393d;" parent="1" vertex="1">
+      <mxGeometry x="1060" y="620" width="320" height="120" as="geometry" />
+    </mxCell>
+    <mxCell id="dcategoria-1" value="id: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dcategoria" vertex="1">
+      <mxGeometry y="28" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dcategoria-2" value="nombre: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dcategoria" vertex="1">
+      <mxGeometry y="52" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dcategoria-3" value="table: String" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dcategoria" vertex="1">
+      <mxGeometry y="76" width="320" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="dcategoria-4" value="getLista(): List&lt;DCategoria&gt;" style="text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;whiteSpace=wrap;html=1;" parent="dcategoria" vertex="1">
+      <mxGeometry y="100" width="320" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- Edges (orthogonal, dark stroke) -->
+    <mxCell id="edge1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeColor=#36393d;" parent="1" source="ppedido" target="npedido" edge="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="edge2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeColor=#36393d;" parent="1" source="ppedido" target="nproducto" edge="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="edge3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeColor=#36393d;" parent="1" source="npedido" target="dpedido" edge="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="edge4" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeColor=#36393d;" parent="1" source="npedido" target="ndetalle" edge="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="edge5" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeColor=#36393d;" parent="1" source="ndetalle" target="ddetalle" edge="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="edge6" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeColor=#36393d;" parent="1" source="nproducto" target="dproducto" edge="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="edge7" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeColor=#36393d;" parent="1" source="ncategoria" target="dcategoria" edge="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>

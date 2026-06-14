@@ -1,0 +1,35 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Assemble Debug",
+			"type": "shell",
+			"command": "e:\\Archivos_de_antes\\UAGRM\\Semestre 2-2025\\Arquitectura_software\\ecommerceArqui\\gradlew.bat",
+			"args": [
+				"assembleDebug",
+				"--no-daemon",
+				"--stacktrace"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$gradle"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Assemble Debug",
+			"type": "shell",
+			"command": "e:\\Archivos_de_antes\\UAGRM\\Semestre 2-2025\\Arquitectura_software\\ecommerceArqui\\gradlew.bat",
+			"args": [
+				"assembleDebug",
+				"--no-daemon",
+				"--stacktrace"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		}
+	]
+}

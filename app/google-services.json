@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "481653344538",
+    "project_id": "dususario-e0d4d",
+    "storage_bucket": "dususario-e0d4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481653344538:android:e5b46b8e96e032b9a284a3",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN1XXcgC_FhSUViy6dok5p32tFnyXtp24"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

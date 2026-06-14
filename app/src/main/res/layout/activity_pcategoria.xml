@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_categoria"
+    android:padding="16dp">
+
+    <!-- Título -->
+    <TextView
+        style="@style/TitleStyle"
+        android:layout_width="match_parent"
+        android:text="Gestión de Categorías"
+        android:gravity="center"
+        android:drawableStart="@android:drawable/ic_menu_sort_by_size"
+        android:drawablePadding="8dp" />
+
+    <!-- Formulario en Card -->
+    <LinearLayout style="@style/CardStyle">
+
+        <TextView
+            style="@style/SubtitleStyle"
+            android:text="Información de Categoría" />
+
+        <EditText
+            android:id="@+id/txtId"
+            style="@style/EditTextStyle"
+            android:hint="🏷️ ID Categoría" />
+
+        <EditText
+            android:id="@+id/txtNombre"
+            style="@style/EditTextStyle"
+            android:hint="📂 Nombre de Categoría" />
+
+    </LinearLayout>
+
+    <!-- Botones de acción -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnListar"
+            style="@style/ButtonPrimary"
+            android:text="📋 Listar" />
+
+        <Button
+            android:id="@+id/btnAgregar"
+            style="@style/ButtonPrimary"
+            android:text="➕ Agregar" />
+
+        <Button
+            android:id="@+id/btnActualizar"
+            style="@style/ButtonPrimary"
+            android:text="✏️ Actualizar"
+            android:background="@color/accent_orange" />
+
+        <Button
+            android:id="@+id/btnEliminar"
+            style="@style/ButtonPrimary"
+            android:text="🗑️ Eliminar"
+            android:background="@color/accent_red" />
+
+    </LinearLayout>
+
+    <!-- Lista de categorías en Card -->
+    <LinearLayout style="@style/CardStyle"
+        android:layout_weight="1">
+
+        <TextView
+            style="@style/SubtitleStyle"
+            android:text="Lista de Categorías" />
+
+        <ListView
+            android:id="@+id/lstCategorias"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@color/gray_light"
+            android:dividerHeight="1dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
